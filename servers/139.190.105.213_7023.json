@@ -1,1 +1,15 @@
-
+{
+    "application_id": "1558188556126523415",
+    "logo": "MAYDAY_PNG",
+    "small_image": "",
+    "large_text": "Mayday Roleplay",
+    "small_text": "{PLAYERS}/{MAX_PLAYERS} players online",
+    "details": "{SERVER_NAME}",
+    "state": "{USERNAME}",
+    "buttons": [
+        {
+            "label": "Join Server",
+            "url": "samp://139.190.105.213:7023"
+        }
+    ]
+}
